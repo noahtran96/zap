@@ -25,7 +25,7 @@
     </properties>
 
     <modules>
-
+        <module>zap-auth-service</module>
     </modules>
 
     <build>
