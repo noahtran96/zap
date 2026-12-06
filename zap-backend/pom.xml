@@ -26,6 +26,7 @@
 
     <modules>
         <module>zap-auth-service</module>
+        <module>zap-product-service</module>
     </modules>
 
     <build>
